@@ -35,7 +35,7 @@ def gestionar_solicitud(data):
     estado_final = ""
     if cuota_prestamo_nuevo <= capacidad_disponible:
         if monto > salario_base * 5:
-            estado_final = "REVISION MANUAL"
+            estado_final = "REVISION_MANUAL"
         else:
             estado_final = "APROBADO"
     else:
